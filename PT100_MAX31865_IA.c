@@ -88,7 +88,6 @@ typedef signed   int32  s32;
 #define CFG_AUTO          0x40        // D6 1 = conversion automatica continua
 #define CFG_1SHOT         0x20        // D5 1 = iniciar una conversion (autoborrado)
 #define CFG_3WIRE         0x10        // D4 1 = 3 hilos ; 0 = 2/4 hilos
-#define CFG_FAULT_AUTO    0x04        // D3:D2 = 01 : deteccion automatica (100 us)
 #define CFG_FAULT_MAN1    0x08        // D3:D2 = 10 : deteccion manual, paso 1
 #define CFG_FAULT_MAN2    0x0C        // D3:D2 = 11 : deteccion manual, paso 2
 #define CFG_CLEAR         0x02        // D1 1 = borrar Fault Status (autoborrado)
